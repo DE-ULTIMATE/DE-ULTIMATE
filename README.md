@@ -4,28 +4,28 @@
 
 **Think. Code. Create. Innovate.**
 
-I’m a student developer from Ghana interested in building useful digital products and learning by creating real projects.
+I'm a Ghana-based student developer building practical digital experiences and learning through real projects. Under the **DEULTIMATE** identity, I explore how software can make everyday services more useful and accessible.
 
-I enjoy working across web development, Python, Flask, and progressive web applications. My goal is to turn practical ideas into accessible technology.
+🌐 **Portfolio:** [de-ultimate.github.io/deultimate-portfolio](https://de-ultimate.github.io/deultimate-portfolio/)  
+💻 **GitHub:** [@DE-ULTIMATE](https://github.com/DE-ULTIMATE)
 
-## Featured work
+## Featured projects
 
-| Project | What it is |
-| --- | --- |
-| [Sickbay AI](https://deultimate1099.pythonanywhere.com) | A school sickbay management platform designed to support health administration and record workflows. |
-| [Asanteman Tech Society](https://atsgh.pythonanywhere.com) | A technology community website with student-focused learning features. |
-| [Portfolio](https://de-ultimate.github.io/deultimate-portfolio/) | My projects, development interests, and work in one place. |
+| Project | Overview | Link |
+| --- | --- | --- |
+| **Sickbay AI** | A school sickbay management platform supporting health administration and record workflows. | [Visit project](https://deultimate1099.pythonanywhere.com) |
+| **Asanteman Tech Society** | A technology community website with student-focused learning features. | [Visit website](https://atsgh.pythonanywhere.com) |
+| **DEULTIMATE Portfolio** | My developer profile, selected work, and areas of interest. | [Explore portfolio](https://de-ultimate.github.io/deultimate-portfolio/) |
 
 ## Technologies & interests
 
 - **Languages:** Python, HTML, CSS, JavaScript
 - **Frameworks:** Flask
-- **Interests:** Web applications, progressive web apps, user-focused design, and educational technology
+- **Exploring:** Web applications, progressive web apps, responsive interfaces, and educational technology
 
-## Find me
+## About DEULTIMATE TECHNOLOGIES
 
-- GitHub: [@DE-ULTIMATE](https://github.com/DE-ULTIMATE)
-- Portfolio: [deultimate-portfolio](https://de-ultimate.github.io/deultimate-portfolio/)
+DEULTIMATE TECHNOLOGIES is the brand identity behind my ongoing learning and development work. I focus on building useful digital tools, improving my skills, and sharing projects as they grow.
 
 ---
 
