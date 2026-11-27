@@ -1,16 +1,32 @@
-## Hi there 👋
+# Nartey Emmanuel Morrison
 
-<!--
-**DE-ULTIMATE/DE-ULTIMATE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### DEULTIMATE · Student Developer · DEULTIMATE TECHNOLOGIES
 
-Here are some ideas to get you started:
+**Think. Code. Create. Innovate.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a student developer from Ghana interested in building useful digital products and learning by creating real projects.
+
+I enjoy working across web development, Python, Flask, and progressive web applications. My goal is to turn practical ideas into accessible technology.
+
+## Featured work
+
+| Project | What it is |
+| --- | --- |
+| [Sickbay AI](https://deultimate1099.pythonanywhere.com) | A school sickbay management platform designed to support health administration and record workflows. |
+| [Asanteman Tech Society](https://atsgh.pythonanywhere.com) | A technology community website with student-focused learning features. |
+| [Portfolio](https://de-ultimate.github.io/deultimate-portfolio/) | My projects, development interests, and work in one place. |
+
+## Technologies & interests
+
+- **Languages:** Python, HTML, CSS, JavaScript
+- **Frameworks:** Flask
+- **Interests:** Web applications, progressive web apps, user-focused design, and educational technology
+
+## Find me
+
+- GitHub: [@DE-ULTIMATE](https://github.com/DE-ULTIMATE)
+- Portfolio: [deultimate-portfolio](https://de-ultimate.github.io/deultimate-portfolio/)
+
+---
+
+*Learning continuously. Building thoughtfully.*
